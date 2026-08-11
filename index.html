@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yusuf Baran Akmanoğlu — Full-Stack Developer & IT Technician</title>
+  <meta name="description"
+    content="Full-Stack Developer, IT Technician & Cyber Security Enthusiast based in Istanbul. Building modern web apps, CRM systems, and mobile applications." />
+  <meta name="keywords"
+    content="Yusuf Baran Akmanoğlu, Full-Stack Developer, IT Technician, Cyber Security, React, ASP.NET Core, Portfolio" />
+  <meta name="author" content="Yusuf Baran Akmanoğlu" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Yusuf Baran Akmanoğlu — Full-Stack Developer & IT Technician" />
+  <meta property="og:description" content="Full-Stack Developer, IT Technician & Cyber Security Enthusiast." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══ Custom Cursor ═══ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══ Scanline ═══ -->
+  <div class="scanline"></div>
+
+  <!-- ═══ PRELOADER ═══ -->
+  <div id="preloader">
+    <div class="scanline"></div>
+    <div class="preloader-inner">
+      <div class="terminal-header">
+        <div class="terminal-dot red"></div>
+        <div class="terminal-dot yellow"></div>
+        <div class="terminal-dot green"></div>
+        <span class="terminal-title">baran@portfolio ~ %</span>
+      </div>
+      <div class="terminal-body glass" style="border-radius: 12px;">
+        <div class="terminal-line" id="tl-1">> initializing system...</div>
+        <div class="terminal-line" id="tl-2">> loading modules...</div>
+        <div class="terminal-line" id="tl-3">> compiling portfolio...</div>
+        <div class="terminal-line" id="tl-4">> deploying interface...</div>
+        <div class="terminal-line ready" id="tl-5">> status: READY_<span class="terminal-cursor-blink"></span></div>
+      </div>
+      <div class="loading-bar">
+        <div class="loading-bar-fill" id="loading-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" data-magnetic>
+        <span class="text-gradient">BA</span><span class="dot">.</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link" data-i18n="nav.about" data-magnetic>Hakkımda</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills" data-magnetic>Yetenekler</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience" data-magnetic>Deneyim</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects" data-magnetic>Projeler</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education" data-magnetic>Eğitim</a>
+      </div>
+
+      <div class="nav-right">
+        <!-- Language Toggle -->
+        <button class="lang-toggle glass" id="lang-toggle" data-lang="tr" data-hover aria-label="Toggle language">
+          <div class="lang-slider"></div>
+          <span class="lang-label lang-label-tr">TR</span>
+          <span class="lang-label lang-label-en">EN</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn" data-hover aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-links">
+      <a href="#about" class="mobile-menu-link" data-i18n="nav.about">Hakkımda</a>
+      <a href="#skills" class="mobile-menu-link" data-i18n="nav.skills">Yetenekler</a>
+      <a href="#experience" class="mobile-menu-link" data-i18n="nav.experience">Deneyim</a>
+      <a href="#projects" class="mobile-menu-link" data-i18n="nav.projects">Projeler</a>
+      <a href="#education" class="mobile-menu-link" data-i18n="nav.education">Eğitim</a>
+    </div>
+  </div>
+
+  <!-- ═══ HERO SECTION ═══ -->
+  <section id="hero">
+    <div class="hero-grid-bg grid-bg" id="hero-grid"></div>
+    <div class="hero-shape hero-shape-1" id="hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2" id="hero-shape-2"></div>
+    <div class="hero-line hero-line-top"></div>
+    <div class="hero-line hero-line-bottom"></div>
+
+    <div class="hero-content" id="hero-content">
+      <!-- Badge -->
+      <div class="hero-badge glass">
+        <div class="hero-badge-dot"></div>
+        <span data-i18n="hero.badge">ÇALIŞMAYA HAZIR</span>
+      </div>
+
+      <!-- Name -->
+      <h1 class="hero-name text-gradient" id="hero-name" data-i18n="hero.name">YUSUF BARAN AKMANOĞLU</h1>
+
+      <!-- Typed Roles -->
+      <div class="hero-roles">
+        <span class="hero-roles-bracket">{ </span>
+        <span class="hero-typed" id="hero-typed"></span>
+        <span class="hero-cursor"></span>
+        <span class="hero-roles-bracket"> }</span>
+      </div>
+
+      <!-- Contact -->
+      <p class="hero-contact" id="hero-contact" data-i18n="hero.contact">İstanbul, Türkiye | 0544 686 56 38 |
+        yusufbaran360@gmail.com</p>
+
+      <!-- CTAs -->
+      <div class="hero-ctas">
+        <a href="https://github.com/TheBaranDev" target="_blank" rel="noopener noreferrer"
+          class="btn-magnetic btn-primary glass" data-magnetic>
+          <svg class="btn-icon" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+          </svg>
+          GitHub
+        </a>
+        <a href="mailto:yusufbaran360@gmail.com" class="btn-magnetic btn-secondary glass" data-magnetic>
+          <svg class="btn-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          <span data-i18n="hero.cta">İletişim</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="divider">
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ═══ ABOUT SECTION ═══ -->
+  <section id="about" class="section">
+    <div class="section-container">
+      <!-- Header -->
+      <div class="section-header reveal">
+        <span class="section-number">01.</span>
+        <h2 class="section-title" data-i18n="about.title">Hakkımda</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="bento-grid">
+        <!-- About text -->
+        <div class="bento-card bento-card-lg glass glow-border reveal-scale stagger-1">
+          <div class="card-label">
+            <span class="card-label-icon" style="color: var(--cyber-blue);">&lt;/&gt;</span>
+            <span class="card-label-text" data-i18n="about.label">HAKKIMDA</span>
+          </div>
+          <p class="about-text" id="about-text" data-i18n="about.text">Hem donanım, ağ altyapısı ve sistem yönetimi gibi
+            bilişim teknisyenliği alanlarında hem de Full-Stack yazılım geliştirme süreçlerinde pratik tecrübeye
+            sahibim. C#, ASP.NET Core, Python ve React teknolojileriyle CRM panelleri, e-ticaret altyapıları ve mobil
+            uygulamalar geliştirirken; siber güvenlik yetkinliklerimle sistemlerin güvenli çalışmasını sağlıyorum.
+            TÜBİTAK projelerinde teknik arıza tespitinden yazılım mimarisi kurmaya kadar geniş bir yelpazede çözümler
+            üretiyorum.</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="bento-card glass glow-border reveal-scale stagger-2">
+          <div class="stats-card">
+            <div class="stat-block">
+              <span class="stat-number text-gradient">2x</span>
+              <p class="stat-label" data-i18n="stats.tubitak">TÜBİTAK Bilim Fuarı</p>
+            </div>
+            <div class="stat-block">
+              <span class="stat-number text-gradient-blue">1.5</span>
+              <p class="stat-label" data-i18n="stats.crm">Ayda CRM Projesi Tamamlandı</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills: Languages -->
+        <div class="bento-card glass glow-border reveal-scale stagger-3" id="skills">
+          <div class="card-label">
+            <span class="card-label-icon" style="color: var(--matrix-green);">⟨⟩</span>
+            <span class="card-label-text" data-i18n="skills.languagesLabel">DİLLER & FRAMEWORKLER</span>
+          </div>
+          <div class="skill-tags" id="skill-languages">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Skills: Tools -->
+        <div class="bento-card glass glow-border reveal-scale stagger-4">
+          <div class="card-label">
+            <span class="card-label-icon" style="color: var(--cyber-blue);">⚙</span>
+            <span class="card-label-text" data-i18n="skills.toolsLabel">ARAÇLAR & PLATFORMLAR</span>
+          </div>
+          <div class="skill-tags" id="skill-tools">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Skills: Security -->
+        <div class="bento-card glass glow-border security-card reveal-scale stagger-5">
+          <div class="security-orb"></div>
+          <div style="position: relative;">
+            <div class="card-label">
+              <span class="card-label-icon" style="color: var(--matrix-green);">🛡️</span>
+              <span class="card-label-text" data-i18n="skills.securityLabel">SİBER GÜVENLİK</span>
+            </div>
+            <p class="security-text" data-i18n="skills.security">Temel Güvenlik Testleri, Ağ Güvenliği, Sistem Analizi &
+              Güvenlik Araçları</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ═══ EXPERIENCE SECTION ═══ -->
+  <section id="experience" class="section">
+    <div class="experience-bg-orb"></div>
+    <div class="section-narrow">
+      <!-- Header -->
+      <div class="section-header reveal">
+        <span class="section-number">02.</span>
+        <h2 class="section-title" data-i18n="experience.title">Deneyim</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline">
+        <div class="timeline-line" id="timeline-line"></div>
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-card glass glow-border reveal-right">
+          <div class="timeline-top">
+            <div>
+              <h3 class="timeline-role" data-i18n="experience.role">Stajyer Developer</h3>
+              <div class="timeline-company">@<span data-i18n="experience.company">AddressBooking</span></div>
+            </div>
+            <span class="timeline-date" data-i18n="experience.date">Eylül 2025 – Haziran 2026</span>
+          </div>
+
+          <div class="timeline-items" id="experience-items">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ═══ PROJECTS SECTION ═══ -->
+  <section id="projects" class="section">
+    <div class="projects-bg-orb"></div>
+    <div class="section-container">
+      <!-- Header -->
+      <div class="section-header reveal">
+        <span class="section-number">03.</span>
+        <h2 class="section-title" data-i18n="projects.title">Öne Çıkan Projeler</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ═══ EDUCATION SECTION ═══ -->
+  <section id="education" class="section">
+    <div class="section-narrow">
+      <!-- Header -->
+      <div class="section-header reveal">
+        <span class="section-number">04.</span>
+        <h2 class="section-title" data-i18n="education.title">Eğitim & Başarılar</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="education-grid">
+        <!-- School -->
+        <div class="edu-card glass glow-border reveal-left">
+          <div class="edu-orb edu-orb-blue"></div>
+          <div style="position: relative;">
+            <div class="card-label">
+              <span style="font-size: 24px;">🎓</span>
+              <span class="card-label-text" data-i18n="education.label">EĞİTİM</span>
+            </div>
+            <h3 class="edu-school" data-i18n="education.uni_school">İstanbul Üniversitesi (Yönetim Bilişim Sistemleri)</h3>
+            <div class="edu-status" style="margin-bottom: 16px;">
+              <div class="edu-status-dot" style="background: var(--cyber-blue)"></div>
+              <span class="edu-status-text" data-i18n="education.uni_status">Devam Ediyor</span>
+            </div>
+
+            <h3 class="edu-school" data-i18n="education.hs_school">Üsküdar Ticaret Mesleki ve Teknik Anadolu Lisesi (Bilişim Teknolojileri)</h3>
+            <div class="edu-status">
+              <div class="edu-status-dot" style="background: var(--matrix-green)"></div>
+              <span class="edu-status-text" data-i18n="education.hs_status">Mezun</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certs -->
+        <div class="edu-card glass glow-border reveal-right">
+          <div class="edu-orb edu-orb-green"></div>
+          <div style="position: relative;">
+            <div class="card-label">
+              <span style="font-size: 24px;">🏅</span>
+              <span class="card-label-text" data-i18n="education.certsLabel">SERTİFİKALAR</span>
+            </div>
+            <div class="cert-list" id="cert-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer id="footer">
+    <div class="footer-border"></div>
+    <div class="section-narrow" style="text-align: center;">
+      <div class="reveal">
+        <h2 class="footer-cta-title">
+          <span class="text-gradient" data-i18n="footer.cta">Birlikte Çalışalım</span>
+        </h2>
+        <p class="footer-cta-desc" data-i18n="footer.desc">Yeni projeler ve fırsatlar için her zaman açığım. Hadi
+          konuşalım!</p>
+        <a href="mailto:yusufbaran360@gmail.com" class="footer-email-btn" data-magnetic>
+          <svg class="social-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          yusufbaran360@gmail.com
+        </a>
+      </div>
+
+      <!-- Socials -->
+      <div class="footer-socials reveal">
+        <a href="https://github.com/TheBaranDev" target="_blank" rel="noopener noreferrer"
+          class="social-btn github glass" data-magnetic>
+          <svg class="social-icon" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+          </svg>
+        </a>
+        <a href="mailto:yusufbaran360@gmail.com" class="social-btn email glass" data-magnetic>
+          <svg class="social-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+        </a>
+        <a href="tel:+905446865638" class="social-btn phone glass" data-magnetic>
+          <svg class="social-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Credit -->
+      <div class="reveal">
+        <p class="footer-credit" data-i18n="footer.credit">Tasarım & Geliştirme — Baran Akmanoğlu © 2026</p>
+        <p class="footer-credit-sub">Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
